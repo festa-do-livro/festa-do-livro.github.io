@@ -1,5 +1,5 @@
 /* Guarda o app e os dados no aparelho para funcionar sem internet dentro da feira. */
-const CACHE = 'rota-festa-livro-v1';
+const CACHE = 'rota-festa-livro-v2';
 const ARQUIVOS = ['./', 'index.html', 'css/app.css', 'js/app.js', 'js/util.js', 'js/store.js', 'js/mapa.js', 'js/analises.js',
   'data/evento.json', 'data/catalogo.json', 'data/exemplo.json', 'manifest.webmanifest', 'icones/icone-192.png', 'icones/icone-512.png'];
 self.addEventListener('install', e => e.waitUntil(caches.open(CACHE).then(c => c.addAll(ARQUIVOS)).then(() => self.skipWaiting())));
