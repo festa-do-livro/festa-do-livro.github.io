@@ -1,0 +1,125 @@
+{
+ "_nota": "Lista de exemplo usada pelo botão 'Carregar lista de exemplo'.",
+ "livros": [
+  {
+   "id": "isbn-9786559210572",
+   "t": "Grande sertão: veredas (Edição de bolso)",
+   "a": "Rosa, João Guim",
+   "p": "Companhia das Letras",
+   "isbn": "9786559210572",
+   "pr": 39,
+   "pc": 79.9,
+   "e": 59
+  },
+  {
+   "id": "isbn-9786580309313",
+   "t": "TORTO ARADO",
+   "a": "VIEIRA JUNIOR, ITAMAR",
+   "p": "todavia",
+   "isbn": "9786580309313",
+   "pr": 44.9,
+   "pc": 89.9,
+   "e": 48
+  },
+  {
+   "id": "isbn-9788501078896",
+   "t": "CEM ANOS DE SOLIDAO (CAPA FLEXIVEL)",
+   "a": "MARQUEZ, GABRIEL GARCIA",
+   "p": "Record (Grupo)",
+   "isbn": "9788501078896",
+   "pr": 59.95,
+   "pc": 119.9,
+   "e": 11
+  },
+  {
+   "id": "isbn-9786586497205",
+   "t": "Pele negra, máscaras brancas",
+   "a": "Frantz Fanon",
+   "p": "Ubu",
+   "isbn": "9786586497205",
+   "pr": 44.95,
+   "pc": 89.9,
+   "e": 29
+  },
+  {
+   "id": "isbn-9788535933925",
+   "t": "Sapiens (Nova edição)",
+   "a": "Harari, Yuval Noah",
+   "p": "Companhia das Letras",
+   "isbn": "9788535933925",
+   "pr": 49,
+   "pc": 99.9,
+   "e": 59
+  },
+  {
+   "id": "isbn-9788535925487",
+   "t": "Raízes do Brasil",
+   "a": "Holanda, Sérgio Buarque de",
+   "p": "Companhia das Letras",
+   "isbn": "9788535925487",
+   "pr": 39,
+   "pc": 79.9,
+   "e": 59
+  },
+  {
+   "id": "isbn-9788535930313",
+   "t": "Ensaio sobre a cegueira (Nova edição)",
+   "a": "Saramago, José",
+   "p": "Companhia das Letras",
+   "isbn": "9788535930313",
+   "pr": 47,
+   "pc": 94.9,
+   "e": 59
+  },
+  {
+   "id": "isbn-9788539308347",
+   "t": "MACUNAIMA",
+   "a": "",
+   "p": "Ed. Unesp",
+   "isbn": "9788539308347",
+   "pr": 24,
+   "pc": 48,
+   "e": 3
+  },
+  {
+   "id": "isbn-9786550974343",
+   "t": "Vidas secas",
+   "a": "",
+   "p": "Ciranda Cultural (Grupo)",
+   "isbn": "9786550974343",
+   "pr": 14.95,
+   "pc": 29.9,
+   "e": 21
+  },
+  {
+   "id": "isbn-9788595081529",
+   "t": "O PEQUENO PRÍNCIPE",
+   "a": "Antoine de Saint-Exupéry",
+   "p": "HarperCollins Brasil",
+   "isbn": "9788595081529",
+   "pr": 6.45,
+   "pc": 12.9,
+   "e": 36
+  },
+  {
+   "id": "isbn-9788563560933",
+   "t": "O Alienista",
+   "a": "Assis, Machado de",
+   "p": "Companhia das Letras",
+   "isbn": "9788563560933",
+   "pr": 27,
+   "pc": 54.9,
+   "e": 59
+  },
+  {
+   "id": "isbn-9786555397949",
+   "t": "DOM CASMURRO",
+   "a": "Assis, Machado de",
+   "p": "Melhoramentos",
+   "isbn": "9786555397949",
+   "pr": 20,
+   "pc": 42,
+   "e": 20
+  }
+ ]
+}

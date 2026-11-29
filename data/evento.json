@@ -1,0 +1,525 @@
+{
+ "nome": "28ª Festa do Livro da USP",
+ "nomeCurto": "Festa do Livro da USP",
+ "site": "https://festadolivro.edusp.com.br/28-festa-do-livro-da-usp",
+ "catalogoConsultadoEm": "2026-11-28",
+ "moeda": "BRL",
+ "espacos": [
+  {
+   "id": "g",
+   "nome": "Espaço Verde",
+   "cor": "#4fb37a",
+   "corClara": [
+    "#d6efdf",
+    "#24412f"
+   ]
+  },
+  {
+   "id": "p",
+   "nome": "Espaço Rosa",
+   "cor": "#ea4a52",
+   "corClara": [
+    "#fbd7d9",
+    "#4a2225"
+   ]
+  },
+  {
+   "id": "b",
+   "nome": "Espaço Marrom",
+   "cor": [
+    "#4b1b16",
+    "#a5553f"
+   ],
+   "corClara": [
+    "#e3d0cc",
+    "#3b2420"
+   ]
+  }
+ ],
+ "mapa": {
+  "_nota": "Coordenadas no sistema da planta oficial (eixo y vai de 270 a 1935 em cada espaço). Cada fileira de estandes: [espaço, fileira, [[número, y inicial, y final], ...]]. Fileiras: R = de cima, M = do meio, L = de baixo, MR = meio e baixo juntos.",
+  "fileiras": [
+   [
+    "g",
+    "L",
+    [
+     [
+      1,
+      300,
+      780
+     ],
+     [
+      5,
+      948,
+      1145
+     ],
+     [
+      8,
+      1200,
+      1370
+     ],
+     [
+      10,
+      1425,
+      1595
+     ],
+     [
+      13,
+      1650,
+      1820
+     ]
+    ]
+   ],
+   [
+    "g",
+    "M",
+    [
+     [
+      4,
+      835,
+      1030
+     ],
+     [
+      7,
+      1088,
+      1285
+     ],
+     [
+      9,
+      1342,
+      1540
+     ],
+     [
+      12,
+      1595,
+      1820
+     ]
+    ]
+   ],
+   [
+    "g",
+    "R",
+    [
+     [
+      2,
+      300,
+      720
+     ],
+     [
+      3,
+      780,
+      1030
+     ],
+     [
+      6,
+      1090,
+      1315
+     ],
+     [
+      11,
+      1370,
+      1820
+     ]
+    ]
+   ],
+   [
+    "p",
+    "L",
+    [
+     [
+      16,
+      410,
+      548
+     ],
+     [
+      19,
+      590,
+      728
+     ],
+     [
+      22,
+      788,
+      945
+     ],
+     [
+      25,
+      987,
+      1143
+     ],
+     [
+      28,
+      1186,
+      1423
+     ],
+     [
+      31,
+      1465,
+      1683
+     ],
+     [
+      36,
+      1762,
+      1900
+     ]
+    ]
+   ],
+   [
+    "p",
+    "M",
+    [
+     [
+      15,
+      410,
+      548
+     ],
+     [
+      18,
+      590,
+      728
+     ],
+     [
+      21,
+      768,
+      905
+     ],
+     [
+      24,
+      948,
+      1085
+     ],
+     [
+      27,
+      1125,
+      1265
+     ],
+     [
+      30,
+      1305,
+      1503
+     ],
+     [
+      33,
+      1543,
+      1720
+     ],
+     [
+      35,
+      1762,
+      1900
+     ]
+    ]
+   ],
+   [
+    "p",
+    "R",
+    [
+     [
+      14,
+      410,
+      608
+     ],
+     [
+      17,
+      648,
+      786
+     ],
+     [
+      20,
+      828,
+      985
+     ],
+     [
+      23,
+      1027,
+      1185
+     ],
+     [
+      26,
+      1225,
+      1363
+     ],
+     [
+      29,
+      1405,
+      1543
+     ],
+     [
+      32,
+      1583,
+      1720
+     ],
+     [
+      34,
+      1762,
+      1900
+     ]
+    ]
+   ],
+   [
+    "b",
+    "L",
+    [
+     [
+      39,
+      312,
+      498
+     ],
+     [
+      42,
+      537,
+      635
+     ],
+     [
+      45,
+      675,
+      878
+     ],
+     [
+      48,
+      950,
+      1050
+     ],
+     [
+      50,
+      1072,
+      1360
+     ],
+     [
+      55,
+      1433,
+      1585
+     ],
+     [
+      58,
+      1623,
+      1723
+     ],
+     [
+      60,
+      1762,
+      1895
+     ]
+    ]
+   ],
+   [
+    "b",
+    "M",
+    [
+     [
+      38,
+      312,
+      430
+     ],
+     [
+      41,
+      468,
+      620
+     ],
+     [
+      44,
+      657,
+      808
+     ],
+     [
+      47,
+      847,
+      998
+     ],
+     [
+      49,
+      1037,
+      1170
+     ],
+     [
+      52,
+      1210,
+      1345
+     ],
+     [
+      54,
+      1382,
+      1515
+     ],
+     [
+      57,
+      1555,
+      1690
+     ]
+    ]
+   ],
+   [
+    "b",
+    "R",
+    [
+     [
+      37,
+      312,
+      445
+     ],
+     [
+      40,
+      485,
+      620
+     ],
+     [
+      43,
+      675,
+      790
+     ],
+     [
+      46,
+      882,
+      1090
+     ],
+     [
+      51,
+      1123,
+      1290
+     ],
+     [
+      53,
+      1330,
+      1430
+     ],
+     [
+      56,
+      1503,
+      1670
+     ]
+    ]
+   ],
+   [
+    "b",
+    "MR",
+    [
+     [
+      59,
+      1710,
+      1895
+     ]
+    ]
+   ]
+  ],
+  "passagens": {
+   "g": [
+    470,
+    1059,
+    1313,
+    1567,
+    1878
+   ],
+   "p": [
+    340,
+    569,
+    748,
+    926,
+    1105,
+    1285,
+    1523,
+    1741,
+    1918
+   ],
+   "b": [
+    290,
+    449,
+    638,
+    828,
+    1017,
+    1190,
+    1363,
+    1535,
+    1700,
+    1915
+   ]
+  },
+  "entrada": "Entrada",
+  "saida": "Saída Raia Olímpica →"
+ },
+ "editorasPorEstande": {
+  "1": "Edusp",
+  "2": "Editora 34",
+  "3": "Ed. Unesp",
+  "4": "Aller, Com-Arte, Ed. UnB, EdUFSC, EESC-USP, IEA-USP, Iskra / Casa Marx, Maria Antonia GMARX, Publicações BBM, Revista USP, Selin Trovoar",
+  "5": "Ateliê",
+  "6": "Ed. da Unicamp",
+  "7": "Ed. Mackenzie, Ed. PUCPRESS, Ed. UFABC, Ed. UFPR, Ed. UFV, Editus, EdUEFS, EDUEL, Eduem, EdUFBA, EdUFSCar, EdUNEB, EdUNILA, Pontes",
+  "8": "Perspectiva",
+  "9": "Ed. Unifesp, Ercolano, Fiocruz, GLAC, Quina, Sisko, Sobinfluencia, Temporal, Zagodoni, Zain",
+  "10": "Ed. UFMG",
+  "11": "Civilização Brasileira, Paz & Terra, Record (Grupo)",
+  "12": "Contexto, Hucitec, LF Editorial, Moinhos, Seja Breve, Via Lettera",
+  "13": "Boitempo",
+  "14": "Brinque-Book, Companhia das Letrinhas, Pequena Zahar",
+  "15": "baião, Biruta / Gaivota, Casa de Letras, HarperKids, Pé da Letra, Pulo do Gato, Quatro Cantos, Solisluna",
+  "16": "Carochinha, Jujuba",
+  "17": "Girassol (Grupo), Paulinas",
+  "18": "Ateliê da Escrita, Boitatá, Caxinguelê, Livros da Matriz, Mil Caramiolas, Mostarda, Viajante do Tempo",
+  "19": "Aletria, Bamboozinho, Miolo Mole",
+  "20": "Galerinha Record & Reco-Reco, Melhoramentos, Telos",
+  "21": "Catapulta, Ciranda Cultural (Grupo), Joaquina",
+  "22": "Caixote, Duna Dueto, Ôzé, Panda Books",
+  "23": "Autores Associados, Cortez, Papirus",
+  "24": "Arole, Barraco, Cintra, Neomarginal, Parábola, Pedrazul (Grupo), Peirópolis",
+  "25": "Amore, Latitude, Malê, Plataforma 21, VR Editora",
+  "26": "L&PM",
+  "27": "Taschen",
+  "28": "Anita Garibaldi, Annablume, Contraponto, Escala, Intermeios, Lexikon, Mnema, Odysseus",
+  "29": "Seiva, Ubu",
+  "30": "Arquipélago, Bazar do Tempo, Carambaia, Cobogó, Fino Traço, Fósforo / Círculo de Poemas, Intrínseca",
+  "31": "Estação Liberdade, Vozes",
+  "32": "INM Editora, Martin Claret",
+  "33": "Contracorrente, Cosac, Dublinense, Kotter, Letra Selvagem, Patuá, UK’A - Arte e Literatura, Valentina",
+  "34": "Globo Livros",
+  "35": "100/Cabeças, Amelì, Ars et Vita, Arte & Letra, Kitembo, Lote 42, Matrix, Palas Athena, Phorte, Solaris",
+  "36": "HarperCollins",
+  "37": "Caveirinha, DarkSide",
+  "38": "Brasiliense, Edições Sesc SP, Martins Fontes - Selo Martins, Monolito, Paco",
+  "39": "Blucher",
+  "40": "Planeta",
+  "41": "Dandara, Diadorim, Pensamento (Grupo), Reformatório, Senac SP",
+  "42": "Elefante, Expressão Popular, Funilaria",
+  "43": "Global",
+  "44": "Edipro, Iná, LVM, nVersos, Pinard",
+  "45": "Autêntica (Grupo)",
+  "46": "Nova Fronteira / Trama / Ediouro, Pallas, Rocco",
+  "47": "Âyiné, AzuCo, Hedra, N-1 edições, Olhares, Tabla",
+  "48": "todavia",
+  "49": "Alameda, Atheneu, DBA, Manole, Nós, Terra Virgem, Zouk",
+  "50": "Antofágica, Balão, Comix Zone, Hyperion Comics, Pipoca & Nanquim, Poptopia, QS Comics, Risco, Tabula, Trem Fantasma, Zarabatana",
+  "51": "Ideias & Letras, Loyola, Nova Alexandria / Volta e Meia",
+  "52": "Autonomia Literária, Escuta, Grua, Julius ArtStudio, LavraPalavra, Relicário, Revista e Editora Cult, Sundermann, Usina, Via Verita, Zapata Edições",
+  "53": "Summus (Grupo), Tinta-da-China",
+  "54": "BEĨ, Buzz, Capivara, Da Vinci, Figura, Universo dos Livros",
+  "55": "Conrad, Nacional, Veneta",
+  "56": "Instituto Moreira Salles, Instituto Tomie Ohtake, JBC",
+  "57": "Astral Cultural, Barbatana, Book One / Excelsior (Grupo), Cobalto, Instante, Magnética, MASP, MPEG, Mundaréu / Manjuba, TantaTinta",
+  "58": "NewPOP",
+  "59": "Companhia das Letras, Zahar",
+  "60": "Aleph (Grupo)"
+ },
+ "apelidosDeEditoras": {
+  "ims": 56,
+  "sesc sp": 38,
+  "senac sao paulo": 41,
+  "harpercollins brasil": 36,
+  "loyola": 51,
+  "fosforo": 30,
+  "tantatinta carlini e caniato": 57,
+  "casa marx iskra": 4,
+  "maria antonia gmarx": 4,
+  "atelie": 5,
+  "movimento neomarginal": 24,
+  "book one": 57,
+  "biruta": 15,
+  "azuco": 47,
+  "zapata": 52,
+  "darkside magnetica": 37,
+  "nova fronteira trama": 46,
+  "ufsc": 4,
+  "revista iea": 4
+ },
+ "api": {
+  "url": "https://festadolivro.edusp.com.br/api/v1/event-books",
+  "flag": "28-festa-do-livro-da-usp"
+ }
+}

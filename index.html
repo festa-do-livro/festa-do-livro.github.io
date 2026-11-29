@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rota na Festa do Livro</title>
+<meta name="description" content="Monte sua lista de livros, veja os estandes no mapa e siga a rota mais curta pela Festa do Livro da USP.">
+<meta name="theme-color" content="#fff9e3">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/app.css">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icones/icone-192.png">
+<link rel="apple-touch-icon" href="icones/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Rota na Feira">
+</head>
+<body>
+<div class="topbar" id="topbar"><div class="tb-in">
+<h1 id="titulo">Festa do Livro</h1>
+<button class="sbtn" id="sBtn" aria-label="Buscar livros" aria-expanded="false" aria-controls="sPanel" title="Buscar livros"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M15.5 15.5 21 21" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg></button>
+</div>
+<nav class="tabs" aria-label="Seções do app"><button data-tab="rota" aria-selected="true">Rota</button><button data-tab="analises" aria-selected="false">Análises</button></nav>
+<div class="spanel" id="sPanel" hidden><div class="tb-in sbody">
+<input id="q" type="search" autocomplete="off" placeholder="Buscar na lista ou no catálogo da feira" aria-label="Buscar por título, autor, editora ou ISBN">
+<p class="shint" id="shint"></p><ul class="results" id="results"></ul></div></div>
+</div>
+
+<div id="vRota">
+<header class="band"><div class="wrap">
+<div id="boasVindas"></div>
+<section class="panel" aria-labelledby="pTitle"><h2 id="pTitle">Resumo da compra</h2><div class="tiles" id="stats"></div></section>
+</div></header>
+
+<section class="band" style="padding-top:8px"><div class="wrap cols">
+<div class="mapcol"><div class="mapbox" id="mapbox"><div class="tip" id="tip" role="tooltip" hidden></div>
+<div class="scroll" id="mapScroll"><svg class="mapsvg" id="map" viewBox="0 0 760 1195" role="img" aria-label="Mapa da feira com a rota numerada"></svg></div>
+<div class="legend" id="legend"></div>
+<p class="hint">Arraste o mapa para o lado para ver tudo. Toque num estande para ver as editoras.</p>
+</div></div>
+<div>
+<div class="tools" style="margin-top:0">
+<button class="ghost" id="favF" aria-pressed="false">☆ Favoritos</button>
+<button class="ghost" id="reset">Limpar marcações</button>
+<details class="menu" id="mais"><summary class="ghost" style="display:inline-flex;align-items:center">Lista ▾</summary>
+<div class="pop">
+<button id="exp">Salvar cópia da lista (.json)</button>
+<label>Abrir cópia da lista…<input type="file" id="imp" accept="application/json,.json"></label>
+<button id="demo">Carregar lista de exemplo</button>
+<button id="apagar">Apagar a lista inteira</button>
+</div></details>
+<span class="progress" id="prog"></span>
+</div>
+<div class="stops" id="stops"></div>
+<p class="note" id="nota"></p>
+</div>
+</div></section>
+</div>
+
+<section class="band" id="vAna" hidden style="padding-top:16px"><div class="wrap">
+<div class="ahead"><h2>Análises da lista</h2></div>
+<div id="ana"></div>
+<p class="note">Tudo é calculado no seu aparelho a partir da lista atual e se atualiza sozinho quando você marca, ignora, adiciona ou remove um livro. Os valores não contam os livros ignorados.</p>
+</div></section>
+
+<footer class="band"><div class="wrap" id="rodape"></div></footer>
+
+<dialog id="dlg" aria-labelledby="dTitle">
+<h3 id="dTitle"></h3>
+<p id="dText"></p>
+<div class="dbtns"><button class="ghost" id="dNo" autofocus>Cancelar</button><button class="danger" id="dYes"></button></div>
+</dialog>
+<div class="toast" id="toast" role="status" hidden></div>
+
+<script type="module" src="js/app.js"></script>
+</body>
+</html>
