@@ -4,7 +4,7 @@ App gratuito para planejar a visita à **28ª Festa do Livro da USP**. Você mon
 
 O app funciona direto no navegador, no computador ou no celular. Não pede cadastro, e a sua lista fica salva só no seu aparelho.
 
-**Abra o app:** https://rafaelsa97.github.io/rota-festa-do-livro-usp/
+**Abra o app:** https://festa-do-livro.github.io/
 
 ![Tela final do vídeo, com o app no celular](docs/capa.jpg)
 
@@ -37,14 +37,14 @@ O app funciona direto no navegador, no computador ou no celular. Não pede cadas
 
 ## Como usar no computador
 
-1. Abra **https://rafaelsa97.github.io/rota-festa-do-livro-usp/** no Chrome, Edge, Firefox ou Safari.
+1. Abra **https://festa-do-livro.github.io/** no Chrome, Edge, Firefox ou Safari.
 2. Clique na lupa, busque um livro e clique em **+ Adicionar**. Repita para os outros livros. Para ver como o app funciona antes, clique em **Ver um exemplo**.
 3. A rota aparece no mapa à esquerda. Os estandes aparecem na lista à direita, na ordem da rota.
 4. Para levar a lista ao celular, abra **Lista ▾ › Salvar cópia da lista** e envie o arquivo para você mesmo (por e-mail ou WhatsApp, por exemplo). No celular, abra **Lista ▾ › Abrir cópia da lista…** e escolha o arquivo.
 
 ## Como usar no celular (iPhone ou Android)
 
-1. Abra **https://rafaelsa97.github.io/rota-festa-do-livro-usp/** no navegador do celular.
+1. Abra **https://festa-do-livro.github.io/** no navegador do celular.
 2. Instale o app na tela inicial para abri-lo como um app comum, em tela cheia:
    - **iPhone (Safari):** toque em **Compartilhar** (o quadrado com a seta para cima) › **Adicionar à Tela de Início**.
    - **Android (Chrome):** toque no menu **⋮** › **Instalar app** ou **Adicionar à tela inicial**.
@@ -105,8 +105,8 @@ sw.js, manifest.webmanifest, icones/   funcionamento sem internet e instalação
 O app precisa ser aberto por um servidor web: abrir o `index.html` direto do disco não funciona, porque o navegador bloqueia a leitura dos arquivos de dados. Qualquer servidor simples resolve:
 
 ```bash
-git clone https://github.com/rafaelsa97/rota-festa-do-livro-usp.git
-cd rota-festa-do-livro-usp
+git clone https://github.com/festa-do-livro/festa-do-livro.github.io.git
+cd festa-do-livro.github.io
 python3 -m http.server 8000
 ```
 
@@ -114,7 +114,7 @@ Depois, abra http://localhost:8000 no navegador.
 
 ### Publicar a sua própria cópia
 
-Faça um *fork* deste repositório. Em **Settings › Pages**, escolha **Deploy from a branch**, branch `main` e pasta `/ (root)`. Em um ou dois minutos, o app fica disponível em `https://SEU-USUARIO.github.io/rota-festa-do-livro-usp/`. Também funciona em qualquer hospedagem de arquivos estáticos (Netlify, Cloudflare Pages, o servidor da própria universidade etc.).
+Faça um *fork* deste repositório e, em **Settings › General**, renomeie a sua cópia (por exemplo, para `rota-festa-do-livro`). Em **Settings › Pages**, escolha **Deploy from a branch**, branch `main` e pasta `/ (root)`. Em um ou dois minutos, o app fica disponível em `https://SEU-USUARIO.github.io/rota-festa-do-livro/`. Também funciona em qualquer hospedagem de arquivos estáticos (Netlify, Cloudflare Pages, o servidor da própria universidade etc.).
 
 ---
 
